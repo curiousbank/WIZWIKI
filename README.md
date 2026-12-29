@@ -148,7 +148,7 @@ Primary references:
 
 ## Stack
 
-- Ruby 3.4.9 and Rails 8.1
+- Ruby 3.4.13 and Rails 8.1
 - PostgreSQL 17 with optional `pgvector`
 - Solid Queue, Solid Cache, and Solid Cable
 - Turbo, Stimulus, Importmap, and Tailwind CSS
